@@ -2,16 +2,18 @@
 
 *AI-generated product concepts for discussion. Sample performance requires engineering review.*
 
-## Vanda Zhao
+## Vanda Zhao | Global Product Partnerships, AI Devices | CNCE
 
-**Global Product Partnerships, AI Devices · CNCE**
+**Your Brand. Your Intelligence. One Connected AI Ecosystem.**  
+From a single device to an entire product family, engineered to scale.
 
-I work with consumer brands, private-label retailers and teams with working prototypes. Together with CNCE engineers, we turn one customer use case into a test for the first hardware sample.
+I help global brands, private-label retailers and emerging technology companies turn their AI ambitions into differentiated, scalable hardware products.
 
-### What should your first sample prove?
+At CNCE, we bring together product engineering, on-device AI and large-scale manufacturing to develop intelligent wearables, personal AI devices and connected home experiences.
 
-Can a wearer tell by touch that the camera is covered? Both the necklace and the lapel clip have a sliding shutter in these concepts. Microphone mute is a separate control.
+From a single breakthrough product to an entire AI device ecosystem, we help partners build around their own brand, intelligence and vision.
+
+**Let’s explore what we could build together.**  
+[vanda.zhao@chino-e.com](mailto:vanda.zhao@chino-e.com)
 
 [Explore six device concepts](https://aiglasses.technology/ai-hardware-odm) · [About me](https://aiglasses.technology/about) · [aiglasses.technology](https://aiglasses.technology/)
-
-For ODM or joint development, send one use case and one question to [vanda.zhao@chino-e.com](mailto:vanda.zhao@chino-e.com).
