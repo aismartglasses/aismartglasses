@@ -2,18 +2,18 @@
 
 *AI-generated product concepts for discussion. Sample performance requires engineering review.*
 
-## Vanda Zhao | Global Product Partnerships, AI Devices | CNCE
+## Vanda Zhao
+**Global Product Partnerships, AI Devices | CNCE**
 
-**Your Brand. Your Intelligence. One Connected AI Ecosystem.**  
-From a single device to an entire product family, engineered to scale.
+At CNCE, I help global brands, private-label retailers and emerging technology companies take AI hardware from concept to mass production.
 
-I help global brands, private-label retailers and emerging technology companies turn their AI ambitions into differentiated, scalable hardware products.
+### What we build
+AI glasses, wearables, personal AI devices and connected home products under your brand.
 
-At CNCE, we bring together product engineering, on-device AI and large-scale manufacturing to develop intelligent wearables, personal AI devices and connected home experiences.
+### From one device to a product family
+We bring engineering, on-device AI and manufacturing together. Your glasses and home hub could share one assistant with separate privacy controls.
 
-From a single breakthrough product to an entire AI device ecosystem, we help partners build around their own brand, intelligence and vision.
-
-**Let’s explore what we could build together.**  
+**What should your first prototype prove?**  
 [vanda.zhao@chino-e.com](mailto:vanda.zhao@chino-e.com)
 
 [Explore six device concepts](https://aiglasses.technology/ai-hardware-odm) · [About me](https://aiglasses.technology/about) · [aiglasses.technology](https://aiglasses.technology/)
