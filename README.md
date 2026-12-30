@@ -1,4 +1,4 @@
-[![CNCE 1+N · AI glasses, smart band, visual necklace, clip-on visual tag with both camera shutters closed, desktop AI companion and Home AI NAS](https://raw.githubusercontent.com/aismartglasses/aismartglasses/fe3fba98368173f5817f8f5fdeb67e5381941460/CNCE-1plusN.svg)](https://aiglasses.technology/ai-hardware-odm)
+[![CNCE 1+N · AI glasses, smart band, desktop AI companion, and three Moon Arc finishes each for the visual necklace and clip-on tag with shutters closed and the Home AI NAS](https://raw.githubusercontent.com/aismartglasses/aismartglasses/ee40dbb0dd78cb01b7aaf05fc793389f58e3243f/CNCE-1plusN.svg)](https://aiglasses.technology/ai-hardware-odm)
 
 *AI-generated product concepts for discussion. Sample performance requires engineering review.*
 
