@@ -5,17 +5,20 @@
 ## Vanda Zhao
 **Global Product Partnerships, AI Devices | CNCE**
 
-At CNCE, I help global brands, private-label retailers and emerging technology companies take AI hardware from concept to mass production.
+I help brands build their own AI device ecosystems.
 
-### What we build
-AI glasses, wearables, personal AI devices and connected home products under your brand.
+**One AI Agent. Multiple Devices. One ODM Partner.**
 
-### From one device to a product family
-We bring engineering, on-device AI and manufacturing together.
+At CNCE, I connect product teams with our hardware, firmware, on-device AI and manufacturing engineers. We work on AI glasses, wearables and connected home devices, from concept to mass production.
+
+### What we work out together
+
+- Which tasks should still work when the phone is offline?
+- What can devices share with the user's permission?
+- Which tests should every unit pass before it ships?
+
+[Discuss a project with me](mailto:vanda.zhao@chino-e.com)
 
 [**Home AI NAS with Personal Agent**](https://aiglasses.technology/ai-hardware-odm/home-ai-nas) gives families encrypted automatic backup and a subscription-free local library. Personal Agent follows the conversation and learns how you use your library. Brands can add an optional connection to compatible AI glasses.
-
-**What should your first prototype prove?**  
-[vanda.zhao@chino-e.com](mailto:vanda.zhao@chino-e.com)
 
 [Explore six device concepts](https://aiglasses.technology/ai-hardware-odm) · [About me](https://aiglasses.technology/about) · [aiglasses.technology](https://aiglasses.technology/)
