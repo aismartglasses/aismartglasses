@@ -1,4 +1,4 @@
-[![CNCE 1+N · AI glasses, smart band, desktop AI companion, and three Moon Arc finishes each for the visual necklace and clip-on tag with shutters closed and the Home AI NAS](https://raw.githubusercontent.com/aismartglasses/aismartglasses/ee40dbb0dd78cb01b7aaf05fc793389f58e3243f/CNCE-1plusN.svg)](https://aiglasses.technology/ai-hardware-odm)
+[![CNCE 1+N · AI glasses, smart band, desktop AI companion, visual necklace and clip-on tag in three finishes with shutters closed, and the two-tier Home AI NAS with four status lights](https://raw.githubusercontent.com/aismartglasses/aismartglasses/5cc753ddc5e1cdbc72dcb6a91b6cd1a455c6236a/CNCE-1plusN-V3.svg)](https://aiglasses.technology/ai-hardware-odm)
 
 *AI-generated product concepts for discussion. Sample performance requires engineering review.*
 
@@ -11,7 +11,9 @@ At CNCE, I help global brands, private-label retailers and emerging technology c
 AI glasses, wearables, personal AI devices and connected home products under your brand.
 
 ### From one device to a product family
-We bring engineering, on-device AI and manufacturing together. Your glasses and home hub could share one assistant with separate privacy controls.
+We bring engineering, on-device AI and manufacturing together.
+
+[**Home AI NAS with Personal Agent**](https://aiglasses.technology/ai-hardware-odm/home-ai-nas) gives families encrypted automatic backup and a subscription-free local library. Personal Agent follows the conversation and learns how you use your library. Brands can add an optional connection to compatible AI glasses.
 
 **What should your first prototype prove?**  
 [vanda.zhao@chino-e.com](mailto:vanda.zhao@chino-e.com)
