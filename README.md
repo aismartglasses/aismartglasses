@@ -1,6 +1,6 @@
-[![CNCE 1+N · AI glasses, smart band, desktop AI companion, visual necklace and clip-on tag in three finishes with shutters closed, and the two-tier Home AI NAS with four status lights](https://raw.githubusercontent.com/aismartglasses/aismartglasses/5cc753ddc5e1cdbc72dcb6a91b6cd1a455c6236a/CNCE-1plusN-V3.svg)](https://aiglasses.technology/ai-hardware-odm)
+[![CNCE · Your AI Device Family · AI glasses, smart band, desktop AI companion, visual necklace, clip-on visual tag and Home AI NAS](./CNCE-1plusN-V3.svg)](https://aiglasses.technology/ai-hardware-odm)
 
-*AI-generated product concepts for discussion. Sample performance requires engineering review.*
+*AI-generated visuals of the CNCE AI Device Family. Designs are under development. Sample performance requires engineering review.*
 
 ## Vanda Zhao
 **Global Product Partnerships, AI Devices | CNCE**
@@ -25,4 +25,4 @@ Whether you’re launching a single breakthrough product or building an entire A
 
 [**Home AI NAS with Personal Agent**](https://aiglasses.technology/ai-hardware-odm/home-ai-nas) gives families encrypted automatic backup and a subscription-free local library. Personal Agent follows the conversation and learns how you use your library. Brands can add an optional connection to compatible AI glasses.
 
-[Explore six device concepts](https://aiglasses.technology/ai-hardware-odm) · [About me](https://aiglasses.technology/about) · [aiglasses.technology](https://aiglasses.technology/)
+[Explore the AI Device Family](https://aiglasses.technology/ai-hardware-odm) · [About me](https://aiglasses.technology/about) · [aiglasses.technology](https://aiglasses.technology/)
